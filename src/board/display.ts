@@ -15,6 +15,8 @@ export class Display {
     undefined,
   );
   private state: Array<Array<number>>;
+  // Quarter turns, as passed to microbit_hal_display_rotate.
+  private rotation: number = 0;
   constructor(private leds: SVGElement[]) {
     this.leds = leds;
     this.state = this.initialState();
@@ -57,13 +59,22 @@ export class Display {
     return this.state[x][y];
   }
 
+  /**
+   * Pixel state stays unrotated; rotation only applies when rendering,
+   * as in CODAL.
+   */
+  rotate(rotation: number) {
+    this.rotation = rotation & 3;
+    this.render();
+  }
+
   render() {
     for (let x = 0; x < 5; ++x) {
       for (let y = 0; y < 5; ++y) {
-        const on = this.state[x][y];
+        const value = this.renderValue(x, y);
         const led = this.leds[x * 5 + y];
-        if (on) {
-          const bright = brightMap[this.state[x][y]];
+        if (value) {
+          const bright = brightMap[value];
           led.style.display = "inline";
           led.style.opacity = (bright / 255).toString();
         } else {
@@ -73,7 +84,24 @@ export class Display {
     }
   }
 
+  /**
+   * Value shown at LED (x, y). Matches CODAL's NRF52LEDMatrix::render.
+   */
+  private renderValue(x: number, y: number) {
+    switch (this.rotation) {
+      case 1:
+        return this.state[4 - y][x];
+      case 2:
+        return this.state[4 - x][4 - y];
+      case 3:
+        return this.state[y][4 - x];
+      default:
+        return this.state[x][y];
+    }
+  }
+
   boardStopped() {
+    this.rotation = 0;
     this.clear();
   }
 }

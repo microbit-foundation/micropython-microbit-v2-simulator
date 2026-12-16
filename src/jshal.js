@@ -166,12 +166,12 @@ mergeInto(LibraryManager.library, {
     Module.board.display.setPixel(x, y, value);
   },
 
-  mp_js_hal_display_clear: function () {
-    Module.board.display.clear();
-  },
-
   mp_js_hal_display_read_light_level: function () {
     return Module.board.display.lightLevel.value;
+  },
+
+  mp_js_hal_display_rotate: function (/** @type {number} */ rotation) {
+    Module.board.display.rotate(rotation);
   },
 
   mp_js_hal_accelerometer_get_x: function () {

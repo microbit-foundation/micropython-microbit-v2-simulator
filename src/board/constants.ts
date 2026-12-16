@@ -56,6 +56,7 @@ export const MICROBIT_HAL_ACCELEROMETER_EVT_2G = 12;
 // Microphone events, passed to microbit_hal_level_detector_callback().
 export const MICROBIT_HAL_MICROPHONE_EVT_THRESHOLD_LOW = 1;
 export const MICROBIT_HAL_MICROPHONE_EVT_THRESHOLD_HIGH = 2;
+export const MICROBIT_HAL_MICROPHONE_EVT_CLAP = 8;
 
 // Threshold kind, passed to microbit_hal_microphone_set_threshold().
 export const MICROBIT_HAL_MICROPHONE_SET_THRESHOLD_LOW = 0;

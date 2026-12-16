@@ -874,6 +874,10 @@ export const createMessageListener = (board: Board) => (e: MessageEvent) => {
         board.radio.receive(data.data);
         break;
       }
+      case "clap": {
+        board.microphone.clap();
+        break;
+      }
       case "set_value": {
         const { id, value } = data;
         if (typeof id !== "string") {

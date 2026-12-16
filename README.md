@@ -276,6 +276,18 @@ If you send string data from the program then it will be prepended with the thre
 <td>Set a sensor, button or pin value. The sensor, button or pin is identified by the top-level key in the state. Buttons and pins (touch state) have 0 and 1 values. In future, analog values will be supported for pins.
 
 <tr>
+<td>clap
+<td>
+
+```javascript
+{
+  "kind": "clap"
+}
+```
+
+<td>Simulate a clap, raising <code>SoundEvent.CLAP</code> in the user's program.
+
+<tr>
 <td>radio_input
 <td>
 

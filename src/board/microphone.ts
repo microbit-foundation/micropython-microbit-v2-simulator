@@ -1,4 +1,5 @@
 import {
+  MICROBIT_HAL_MICROPHONE_EVT_CLAP,
   MICROBIT_HAL_MICROPHONE_EVT_THRESHOLD_HIGH,
   MICROBIT_HAL_MICROPHONE_EVT_THRESHOLD_LOW,
 } from "./constants";
@@ -65,6 +66,10 @@ export class Microphone {
         this.soundLevelCallback(MICROBIT_HAL_MICROPHONE_EVT_THRESHOLD_HIGH);
       }
     }
+  }
+
+  clap() {
+    this.soundLevelCallback?.(MICROBIT_HAL_MICROPHONE_EVT_CLAP);
   }
 
   initializeCallbacks(soundLevelCallback: (v: number) => void) {

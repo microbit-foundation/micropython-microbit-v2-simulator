@@ -38,6 +38,12 @@ const specs: Record<string, ExampleSpec> = {
       await sim.expectSerial(/A\n0\n/);
     },
   },
+  clap: {
+    check: async (sim) => {
+      await sim.clap();
+      await sim.expectSerial(/clap\n/);
+    },
+  },
   compass: {
     check: async (sim) => {
       await sim.setValue("compassHeading", 90);
@@ -50,6 +56,16 @@ const specs: Record<string, ExampleSpec> = {
     },
   },
   display: { finishes: true, timeout: 30_000 },
+  display_rotate: {
+    check: async (sim) => {
+      await sim.setValue("buttonA", 1);
+      await sim.setValue("buttonA", 0);
+      // ARROW_NW turned a quarter anticlockwise (ARROW_SW), as CODAL does,
+      // with get_pixel() still unrotated.
+      await sim.expectDisplay("00009:90090:90900:99000:99990");
+      await sim.expectSerial(/rotation 90 top left pixel 9\n/);
+    },
+  },
   inline_assembler: {
     raises: true,
     check: async (sim) => {
@@ -71,6 +87,17 @@ const specs: Record<string, ExampleSpec> = {
     },
   },
   music: { finishes: true },
+  pin_touches: {
+    finishes: true,
+    check: async (sim) => {
+      for (let i = 0; i < 2; i++) {
+        await sim.setValue("pin0", 1);
+        await sim.setValue("pin0", 0);
+      }
+      await sim.setValue("buttonA", 1);
+      await sim.expectSerial(/pin 0 was touched 2 time\(s\)\n/);
+    },
+  },
   pin_logo: {
     check: async (sim) => {
       await sim.setValue("pinLogo", 1);
@@ -101,6 +128,12 @@ const specs: Record<string, ExampleSpec> = {
   },
   sound_effects_builtin: { finishes: true },
   sound_effects_user: { finishes: true },
+  sound_level_db: {
+    check: async (sim) => {
+      await sim.setValue("soundLevel", 255);
+      await sim.expectSerial(/\n255 100\.0\n/);
+    },
+  },
   speech: { finishes: true },
   stack_size: {
     finishes: true,

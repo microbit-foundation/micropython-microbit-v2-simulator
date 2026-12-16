@@ -188,6 +188,10 @@ export class Simulator {
     await this.send({ kind: "unmute" });
   }
 
+  async clap(): Promise<void> {
+    await this.send({ kind: "clap" });
+  }
+
   async config(
     language: string,
     translations: Record<string, string>,

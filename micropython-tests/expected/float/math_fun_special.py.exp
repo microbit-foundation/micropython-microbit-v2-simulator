@@ -1,111 +1,98 @@
-expm1
--0.9997
--0.9179
--0.6321
--0.3935
-0
-0.6487
-11.18
-2980
-log2
-math domain error
-math domain error
-math domain error
-math domain error
-math domain error
--1
-1.322
-3
-log10
-math domain error
-math domain error
-math domain error
-math domain error
-math domain error
--0.301
-0.3979
-0.9031
-cosh
-1490
-6.132
-1.543
-1.128
-1
-1.128
-6.132
-1490
-sinh
--1490
--6.05
--1.175
--0.5211
-0
-0.5211
-6.05
-1490
-tanh
--1
--1
--1
--0.9866
--0.7616
--0.4621
-0
-0.4621
-0.9866
-1
-1
-1
-acosh
-0
-2.292
-0
-asinh
--2.776
--1.647
--0.8814
--0.4812
-0
-0.4812
-1.647
-2.776
-atanh
--2.647
--0.5493
-0
-0.5493
-2.647
-erf
--1
--0.9996
--0.8427
--0.5205
-0
-0.5205
-0.9996
-1
-erfc
-2
-2
-1.843
-1.52
-1
-0.4795
-0.000407
-1.122e-29
-gamma
-999.4
-9.514
-1.772
-1
-0.8862
-3.629e+05
-lgamma
-6.907
-2.253
-0.5724
-0
--0.1208
-12.8
-144.6
-359.1
+expm1(-8) = -0.9997
+expm1(-2.5) = -0.9179
+expm1(-1) = -0.6321
+expm1(-0.5) = -0.3935
+expm1(0) = 0
+expm1(0.5) = 0.6487
+expm1(2.5) = 11.18
+expm1(8) = 2980
+log2(-8) = math domain error
+log2(-2.5) = math domain error
+log2(-1) = math domain error
+log2(-0.5) = math domain error
+log2(0) = math domain error
+log2(0.5) = -1
+log2(2.5) = 1.322
+log2(8) = 3
+log10(-8) = math domain error
+log10(-2.5) = math domain error
+log10(-1) = math domain error
+log10(-0.5) = math domain error
+log10(0) = math domain error
+log10(0.5) = -0.301
+log10(2.5) = 0.3979
+log10(8) = 0.9031
+cosh(-8) = 1490
+cosh(-2.5) = 6.132
+cosh(-1) = 1.543
+cosh(-0.5) = 1.128
+cosh(0) = 1
+cosh(0.5) = 1.128
+cosh(2.5) = 6.132
+cosh(8) = 1490
+sinh(-8) = -1490
+sinh(-2.5) = -6.05
+sinh(-1) = -1.175
+sinh(-0.5) = -0.5211
+sinh(0) = 0
+sinh(0.5) = 0.5211
+sinh(2.5) = 6.05
+sinh(8) = 1490
+tanh(-1e+06) = -1
+tanh(-100) = -1
+tanh(-8) = -1
+tanh(-2.5) = -0.9866
+tanh(-1) = -0.7616
+tanh(-0.5) = -0.4621
+tanh(0) = 0
+tanh(0.5) = 0.4621
+tanh(2.5) = 0.9866
+tanh(8) = 1
+tanh(100) = 1
+tanh(1e+06) = 1
+acosh(1) = 0
+acosh(5) = 2.292
+acosh(1) = 0
+asinh(-8) = -2.776
+asinh(-2.5) = -1.647
+asinh(-1) = -0.8814
+asinh(-0.5) = -0.4812
+asinh(0) = 0
+asinh(0.5) = 0.4812
+asinh(2.5) = 1.647
+asinh(8) = 2.776
+atanh(-0.99) = -2.647
+atanh(-0.5) = -0.5493
+atanh(0) = 0
+atanh(0.5) = 0.5493
+atanh(0.99) = 2.647
+erf(-8) = -1
+erf(-2.5) = -0.9996
+erf(-1) = -0.8427
+erf(-0.5) = -0.5205
+erf(0) = 0
+erf(0.5) = 0.5205
+erf(2.5) = 0.9996
+erf(8) = 1
+erfc(-8) = 2
+erfc(-2.5) = 2
+erfc(-1) = 1.843
+erfc(-0.5) = 1.52
+erfc(0) = 1
+erfc(0.5) = 0.4795
+erfc(2.5) = 0.000407
+erfc(8) = 1.122e-29
+gamma(0.001) = 999.4
+gamma(0.1) = 9.514
+gamma(0.5) = 1.772
+gamma(1) = 1
+gamma(1.5) = 0.8862
+gamma(10) = 3.629e+05
+lgamma(0.001) = 6.907
+lgamma(0.1) = 2.253
+lgamma(0.5) = 0.5724
+lgamma(1) = 0
+lgamma(1.5) = -0.1208
+lgamma(10) = 12.8
+lgamma(50) = 144.6
+lgamma(100) = 359.1

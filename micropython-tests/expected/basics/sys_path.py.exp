@@ -2,7 +2,7 @@
 
 
 
-try:
+import sys
 
-    import usys as sys
+# check that this script was executed from a file of the same name
 

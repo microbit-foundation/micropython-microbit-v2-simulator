@@ -1,56 +1,56 @@
-inf
-0.0000
-nan
-log2 ValueError
-log2 ValueError
-inf
-log2 ValueError
-nan
-log10 ValueError
-log10 ValueError
-inf
-log10 ValueError
-nan
-inf
--inf
-nan
-inf
-inf
-nan
-1.0000
--1.0000
-nan
-inf
--inf
-nan
-acosh ValueError
-acosh ValueError
-0.0000
-inf
-acosh ValueError
-nan
-atanh ValueError
-atanh ValueError
-atanh ValueError
-atanh ValueError
-nan
-1.0000
--1.0000
-nan
-0.0000
-2.0000
-nan
-gamma ValueError
-gamma ValueError
-gamma ValueError
-1.0000
-inf
-gamma ValueError
-nan
-lgamma ValueError
-lgamma ValueError
-lgamma ValueError
-0.0000
-inf
-inf
-nan
+expm1(inf) = inf
+expm1(-inf) = 0.0000
+expm1(nan) = nan
+log2(-1.0000) = ValueError
+log2(0.0000) = ValueError
+log2(inf) = inf
+log2(-inf) = ValueError
+log2(nan) = nan
+log10(-1.0000) = ValueError
+log10(0.0000) = ValueError
+log10(inf) = inf
+log10(-inf) = ValueError
+log10(nan) = nan
+sinh(inf) = inf
+sinh(-inf) = -inf
+sinh(nan) = nan
+cosh(inf) = inf
+cosh(-inf) = inf
+cosh(nan) = nan
+tanh(inf) = 1.0000
+tanh(-inf) = -1.0000
+tanh(nan) = nan
+asinh(inf) = inf
+asinh(-inf) = -inf
+asinh(nan) = nan
+acosh(-1.0000) = ValueError
+acosh(0.9000) = ValueError
+acosh(1.0000) = 0.0000
+acosh(inf) = inf
+acosh(-inf) = ValueError
+acosh(nan) = nan
+atanh(-1.0000) = ValueError
+atanh(1.0000) = ValueError
+atanh(inf) = ValueError
+atanh(-inf) = ValueError
+atanh(nan) = nan
+erf(inf) = 1.0000
+erf(-inf) = -1.0000
+erf(nan) = nan
+erfc(inf) = 0.0000
+erfc(-inf) = 2.0000
+erfc(nan) = nan
+gamma(-2.0000) = ValueError
+gamma(-1.0000) = ValueError
+gamma(0.0000) = ValueError
+gamma(1.0000) = 1.0000
+gamma(inf) = inf
+gamma(-inf) = ValueError
+gamma(nan) = nan
+lgamma(-2.0000) = ValueError
+lgamma(-1.0000) = ValueError
+lgamma(0.0000) = ValueError
+lgamma(1.0000) = 0.0000
+lgamma(inf) = inf
+lgamma(-inf) = inf
+lgamma(nan) = nan

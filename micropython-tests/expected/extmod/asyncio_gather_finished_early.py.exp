@@ -1,0 +1,52 @@
+== start False False False
+task_that_finishes_early a
+task_that_finishes_early b
+('complete', [None, None])
+== start False False True
+task_that_finishes_early a
+task_that_finishes_early b
+('complete', [None, None])
+== start False True False
+task_that_finishes_early a
+task_that_finishes_early b
+('exception', ValueError('intentional exception', 'a'), False)
+== start False True True
+task_that_finishes_early a
+task_that_finishes_early b
+('complete', [ValueError('intentional exception', 'a'), ValueError('intentional exception', 'b')])
+== start True False False
+task_that_runs 0
+task_that_finishes_early a
+task_that_finishes_early b
+task_that_runs 1
+task_that_runs 2
+task_that_runs 3
+task_that_runs 4
+('complete', [None, None, None])
+== start True False True
+task_that_runs 0
+task_that_finishes_early a
+task_that_finishes_early b
+task_that_runs 1
+task_that_runs 2
+task_that_runs 3
+task_that_runs 4
+('complete', [None, None, None])
+== start True True False
+task_that_runs 0
+task_that_finishes_early a
+task_that_finishes_early b
+task_that_runs 1
+task_that_runs 2
+task_that_runs 3
+task_that_runs 4
+('exception', ValueError('intentional exception', 'a'), False)
+== start True True True
+task_that_runs 0
+task_that_finishes_early a
+task_that_finishes_early b
+task_that_runs 1
+task_that_runs 2
+task_that_runs 3
+task_that_runs 4
+('complete', [None, ValueError('intentional exception', 'a'), ValueError('intentional exception', 'b')])

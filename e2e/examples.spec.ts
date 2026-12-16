@@ -62,7 +62,7 @@ const specs: Record<string, ExampleSpec> = {
       await sim.setValue("buttonA", 0);
       // ARROW_NW turned a quarter anticlockwise (ARROW_SW), as CODAL does,
       // with get_pixel() still unrotated.
-      await sim.expectDisplay("00009:90090:90900:99000:99990");
+      await sim.expectDisplay("00009:00090:90900:99000:99900");
       await sim.expectSerial(/rotation 90 top left pixel 9\n/);
     },
   },

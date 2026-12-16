@@ -98,9 +98,11 @@
               <option value="audio">Audio</option>
               <option value="background">Background music and display</option>
               <option value="buttons">Buttons</option>
+              <option value="clap">Clap</option>
               <option value="compass">Compass</option>
               <option value="data_logging">Data logging</option>
               <option value="display">Display</option>
+              <option value="display_rotate">Display rotate</option>
               <option value="inline_assembler">Inline assembler</option>
               <option value="microphone">Microphone</option>
               <option value="music">Music</option>
@@ -113,6 +115,7 @@
                 Sound effects (builtin)
               </option>
               <option value="sound_effects_user">Sound effects (user)</option>
+              <option value="sound_level_db">Sound level (dB)</option>
               <option value="speech">Speech</option>
               <option value="stack_size">Stack size</option>
               <option value="volume">Volume</option>
@@ -338,6 +341,17 @@
           infoText.innerText = JSON.stringify(infoMutable);
           return labelElt;
         };
+        const createSoundEventsUI = function () {
+          const labelElt = document.createElement("label");
+          const text = labelElt.appendChild(document.createElement("span"));
+          text.innerText = "soundEvents";
+          const clap = labelElt.appendChild(document.createElement("button"));
+          clap.innerText = "Clap";
+          clap.addEventListener("click", () => {
+            simulator.postMessage({ kind: "clap" }, "*");
+          });
+          return labelElt;
+        };
 
         // Create UI for sensors.
         const parent = document.querySelector("#sensors");
@@ -352,6 +366,9 @@
               break;
             default:
               parent.appendChild(createInfoUI(component));
+          }
+          if (component.id === "soundLevel") {
+            parent.appendChild(createSoundEventsUI());
           }
         }
       }

@@ -296,6 +296,10 @@ mergeInto(LibraryManager.library, {
     return Module.board.microphone.soundLevel.value;
   },
 
+  mp_js_hal_microphone_get_level_db: function () {
+    return Module.board.microphone.getSoundLevelDb();
+  },
+
   mp_js_hal_audio_play_expression: function (/** @type {any} */ expr) {
     return Module.board.audio.playSoundExpression(UTF8ToString(expr));
   },

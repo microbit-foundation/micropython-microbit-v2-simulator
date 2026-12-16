@@ -86,6 +86,7 @@ bool mp_js_hal_audio_is_expression_active(void);
 void mp_js_hal_microphone_init(void);
 void mp_js_hal_microphone_set_threshold(int kind, int value);
 int mp_js_hal_microphone_get_level(void);
+float mp_js_hal_microphone_get_level_db(void);
 
 void mp_js_radio_enable(uint8_t group, uint8_t max_payload, uint8_t queue);
 void mp_js_radio_disable(void);

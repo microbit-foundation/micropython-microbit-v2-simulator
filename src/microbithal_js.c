@@ -513,3 +513,7 @@ int microbit_hal_microphone_get_level(void) {
     }
     */
 }
+
+float microbit_hal_microphone_get_level_db(void) {
+    return mp_js_hal_microphone_get_level_db();
+}

@@ -11,6 +11,10 @@ on:
 # https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions#concurrency
 concurrency: deploy-python-simulator
 
+env:
+  # renovate: datasource=npm depName=npm
+  NPM_VERSION: "11"
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -29,6 +33,7 @@ jobs:
         with:
           node-version: 24.x
           cache: "npm"
+      - run: npm install -g npm@${{ env.NPM_VERSION }} --registry=https://registry.npmjs.org
       - run: npm ci
       - run: node ./bin/print-ci-env.js >> $GITHUB_ENV
       - uses: microbit-foundation/npm-package-versioner-action@v3

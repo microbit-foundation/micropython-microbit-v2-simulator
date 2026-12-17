@@ -132,6 +132,9 @@ const specs: Record<string, ExampleSpec> = {
     check: async (sim) => {
       await sim.setValue("soundLevel", 255);
       await sim.expectSerial(/\n255 100\.0\n/);
+      // 52 + 128 * 48 / 255, checking the mapping between the ends.
+      await sim.setValue("soundLevel", 128);
+      await sim.expectSerial(/\n128 76\.09\d*\n/);
     },
   },
   speech: { finishes: true },

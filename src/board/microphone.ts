@@ -45,11 +45,11 @@ export class Microphone {
   }
 
   /**
-   * The sound level in dB, converted from the 0-255 level with CODAL's
-   * LevelDetectorSPL mapping (0 is 35dB, 255 is 100dB) and its 52dB floor.
+   * The sound level in dB, converted from the 0-255 level with the device's
+   * LevelDetectorSPL mapping: 0 is 52dB (also its floor) and 255 is 100dB.
    */
   getSoundLevelDb() {
-    return Math.max(52, 35 + (this.soundLevel.value * (100 - 35)) / 255);
+    return 52 + (this.soundLevel.value * (100 - 52)) / 255;
   }
 
   setValue(value: number) {

@@ -276,6 +276,18 @@ If you send string data from the program then it will be prepended with the thre
 <td>Set a sensor, button or pin value. The sensor, button or pin is identified by the top-level key in the state. Buttons and pins (touch state) have 0 and 1 values. In future, analog values will be supported for pins.
 
 <tr>
+<td>clap
+<td>
+
+```javascript
+{
+  "kind": "clap"
+}
+```
+
+<td>Simulate a clap, raising <code>SoundEvent.CLAP</code> in the user's program.
+
+<tr>
 <td>radio_input
 <td>
 
@@ -374,7 +386,7 @@ release. See [Versions](#versions) for when to bump the minor version.
 
 1. Update the lib/micropython-microbit-v2 to the relevant hash. Make sure that its lib/micropython submodule is updated (see checkout instructions above).
 2. Review the full diff for micropython-microbit-v2. In particular, note changes to:
-   1. main.c, src/Makefile and mpconfigport.h all which have simulator versions that may need updates
+   1. main.c, src/Makefile and mpconfigport.h, microbitfs.c, drv_radio.c all which have simulator versions that may need updates
    2. the HAL, which may require implementing in the simulator
    3. the filesystem, which has a JavaScript implementation.
 3. Regenerate the expected output for MicroPython's tests and review the

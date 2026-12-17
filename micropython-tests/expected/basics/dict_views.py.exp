@@ -7,3 +7,6 @@ dict_keys([1])
 dict_values([1, 1])
 TypeError
 TypeError
+TypeError
+<class 'int'>
+TypeError

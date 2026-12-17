@@ -43,7 +43,7 @@ int mp_js_hal_filesystem_readbyte(int idx, size_t offset);
 bool mp_js_hal_filesystem_write(int idx, const char *buf, size_t len);
 
 void mp_js_hal_panic(int code);
-void mp_js_hal_reset(void);
+__attribute__((noreturn)) void mp_js_hal_reset(void);
 
 int mp_js_hal_temperature(void);
 
@@ -51,13 +51,14 @@ int mp_js_hal_button_get_presses(int button);
 bool mp_js_hal_button_is_pressed(int button);
 
 bool mp_js_hal_pin_is_touched(int pin);
+int mp_js_hal_pin_get_touches(int pin);
 int mp_js_hal_pin_get_analog_period_us(int pin);
 int mp_js_hal_pin_set_analog_period_us(int pin, int period);
 
 int mp_js_hal_display_get_pixel(int x, int y);
 void mp_js_hal_display_set_pixel(int x, int y, int value);
-void mp_js_hal_display_clear(void);
 int mp_js_hal_display_read_light_level(void);
+void mp_js_hal_display_rotate(int rotation);
 
 int mp_js_hal_accelerometer_get_x(void);
 int mp_js_hal_accelerometer_get_y(void);
@@ -85,6 +86,7 @@ bool mp_js_hal_audio_is_expression_active(void);
 void mp_js_hal_microphone_init(void);
 void mp_js_hal_microphone_set_threshold(int kind, int value);
 int mp_js_hal_microphone_get_level(void);
+float mp_js_hal_microphone_get_level_db(void);
 
 void mp_js_radio_enable(uint8_t group, uint8_t max_payload, uint8_t queue);
 void mp_js_radio_disable(void);

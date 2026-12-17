@@ -1,4 +1,5 @@
 import {
+  MICROBIT_HAL_MICROPHONE_EVT_CLAP,
   MICROBIT_HAL_MICROPHONE_EVT_THRESHOLD_HIGH,
   MICROBIT_HAL_MICROPHONE_EVT_THRESHOLD_LOW,
 } from "./constants";
@@ -43,6 +44,14 @@ export class Microphone {
     });
   }
 
+  /**
+   * The sound level in dB, converted from the 0-255 level with the device's
+   * LevelDetectorSPL mapping: 0 is 52dB (also its floor) and 255 is 100dB.
+   */
+  getSoundLevelDb() {
+    return 52 + (this.soundLevel.value * (100 - 52)) / 255;
+  }
+
   setValue(value: number) {
     const prev = this.soundLevel.value;
     const curr = value;
@@ -57,6 +66,10 @@ export class Microphone {
         this.soundLevelCallback(MICROBIT_HAL_MICROPHONE_EVT_THRESHOLD_HIGH);
       }
     }
+  }
+
+  clap() {
+    this.soundLevelCallback?.(MICROBIT_HAL_MICROPHONE_EVT_CLAP);
   }
 
   initializeCallbacks(soundLevelCallback: (v: number) => void) {

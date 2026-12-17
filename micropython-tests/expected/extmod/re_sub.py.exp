@@ -31,3 +31,5 @@ b'a'
 a
 TypeError
 a\bc
+*ababcabab
+*abab*ab

@@ -28,6 +28,11 @@
   / -0.0
   ** pow inf inf
   == != < <= > >= False True True True False False
+-2 -inf
+  + - * -inf inf inf
+  / 0.0
+  ** pow 0.0 0.0
+  == != < <= > >= False True False False True True
 -2 nan
   + - * nan nan nan
   / nan
@@ -63,6 +68,11 @@
   / -0.0
   ** pow 1.0 1.0
   == != < <= > >= False True True True False False
+-1 -inf
+  + - * -inf inf inf
+  / 0.0
+  ** pow 1.0 1.0
+  == != < <= > >= False True False False True True
 -1 nan
   + - * nan nan nan
   / nan
@@ -98,6 +108,11 @@
   / 0.0
   ** pow 0.0 0.0
   == != < <= > >= False True True True False False
+0 -inf
+  + - * -inf inf nan
+  / -0.0
+  ** pow inf inf
+  == != < <= > >= False True False False True True
 0 nan
   + - * nan nan nan
   / nan
@@ -133,6 +148,11 @@
   / 0.0
   ** pow 1.0 1.0
   == != < <= > >= False True True True False False
+1 -inf
+  + - * -inf inf -inf
+  / -0.0
+  ** pow 1.0 1.0
+  == != < <= > >= False True False False True True
 1 nan
   + - * nan nan nan
   / nan
@@ -168,6 +188,11 @@
   / 0.0
   ** pow inf inf
   == != < <= > >= False True True True False False
+2 -inf
+  + - * -inf inf -inf
+  / -0.0
+  ** pow 0.0 0.0
+  == != < <= > >= False True False False True True
 2 nan
   + - * nan nan nan
   / nan
@@ -203,7 +228,52 @@ inf inf
   / nan
   ** pow inf inf
   == != < <= > >= True False False True False True
+inf -inf
+  + - * nan inf -inf
+  / nan
+  ** pow 0.0 0.0
+  == != < <= > >= False True False False True True
 inf nan
+  + - * nan nan nan
+  / nan
+  ** pow nan nan
+  == != < <= > >= False True False False False False
+-inf -2
+  + - * -inf -inf inf
+  / inf
+  ** pow 0.0 0.0
+  == != < <= > >= False True True True False False
+-inf -1
+  + - * -inf -inf inf
+  / inf
+  ** pow -0.0 -0.0
+  == != < <= > >= False True True True False False
+-inf 0
+  + - * -inf -inf nan
+  / ZeroDivisionError
+  ** pow 1.0 1.0
+  == != < <= > >= False True True True False False
+-inf 1
+  + - * -inf -inf -inf
+  / -inf
+  ** pow -inf -inf
+  == != < <= > >= False True True True False False
+-inf 2
+  + - * -inf -inf -inf
+  / -inf
+  ** pow inf inf
+  == != < <= > >= False True True True False False
+-inf inf
+  + - * nan -inf -inf
+  / nan
+  ** pow inf inf
+  == != < <= > >= False True True True False False
+-inf -inf
+  + - * -inf nan inf
+  / nan
+  ** pow 0.0 0.0
+  == != < <= > >= True False False True False True
+-inf nan
   + - * nan nan nan
   / nan
   ** pow nan nan
@@ -234,6 +304,11 @@ nan 2
   ** pow nan nan
   == != < <= > >= False True False False False False
 nan inf
+  + - * nan nan nan
+  / nan
+  ** pow nan nan
+  == != < <= > >= False True False False False False
+nan -inf
   + - * nan nan nan
   / nan
   ** pow nan nan

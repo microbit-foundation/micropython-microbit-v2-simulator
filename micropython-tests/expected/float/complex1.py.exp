@@ -1,9 +1,19 @@
 (1+0j)
 (1.2+0j)
 1.2j
+1j
+1j
 (1+0j)
 (1.2+0j)
 1.2j
+(1+1j)
+(1+2j)
+(-1-2j)
+(1-2j)
+(-1-2j)
+(1-2j)
+nanj
+(nan-infj)
 (1+2j)
 (-2+1j)
 True
@@ -42,6 +52,11 @@ False
 (nan+nanj)
 (inf+infj)
 (-inf-infj)
+ValueError 1+2
+ValueError 1j+2
+ValueError 1+2j+3
+ValueError 1+2+3j
+ValueError 1 + 2j
 AttributeError
 TypeError
 TypeError

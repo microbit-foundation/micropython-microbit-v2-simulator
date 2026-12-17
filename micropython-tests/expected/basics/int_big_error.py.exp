@@ -1,6 +1,8 @@
 ValueError
 TypeError
 TypeError
+TypeError
+TypeError
 OverflowError
 ValueError
 ZeroDivisionError

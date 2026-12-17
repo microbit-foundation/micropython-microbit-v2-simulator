@@ -57,6 +57,7 @@ export class StubPin extends BasePin {}
 
 export class TouchPin extends BasePin {
   private _mouseDown: boolean = false;
+  private _touches: number = 0;
 
   private keyListener: (e: KeyboardEvent) => void;
   private mouseDownListener: (e: MouseEvent) => void;
@@ -128,8 +129,19 @@ export class TouchPin extends BasePin {
     this.setValueInternal(value, false);
   }
 
+  getAndClearTouches() {
+    const result = this._touches;
+    this._touches = 0;
+    return result;
+  }
+
   private setValueInternal(value: any, internalChange: boolean) {
+    const wasTouched = this.isTouched();
     super.setValue(value);
+    // Count on touch down, as CODAL does.
+    if (!wasTouched && this.isTouched()) {
+      this._touches++;
+    }
 
     if (internalChange) {
       this.onChange({
@@ -179,5 +191,7 @@ export class TouchPin extends BasePin {
     }
   }
 
-  boardStopped() {}
+  boardStopped() {
+    this._touches = 0;
+  }
 }

@@ -1,76 +1,303 @@
-inf
-nan
-ceil OverflowError
-ceil ValueError
-floor OverflowError
-floor ValueError
-trunc OverflowError
-trunc ValueError
-sqrt ValueError
-0.0000
-inf
-nan
-inf
-nan
-sin ValueError
-nan
-cos ValueError
-nan
-tan ValueError
-nan
-asin ValueError
-1.5708
-asin ValueError
-asin ValueError
-nan
-acos ValueError
-0.0000
-acos ValueError
-acos ValueError
-nan
-1.5708
-nan
-inf
-nan
-inf
-nan
-inf
-nan
-0.0000
-1.0000
-pow ValueError
-pow ValueError
-1.0000
-1.0000
-0.0000
-1.0000
-inf
-nan
-nan
-nan
-1.2000
-1.2000
-fmod ValueError
-fmod ValueError
-0.0000
-fmod ValueError
-fmod ValueError
-nan
-nan
-nan
-0.0000
--0.7854
--2.3562
-2.3562
-0.0000
-1.5708
-0.7854
-nan
-nan
-nan
-0.0000
-inf
-inf
-inf
-nan
-nan
+fabs(0.0000) = 0.0000
+fabs(1.0000) = 1.0000
+fabs(1.1200) = 1.1200
+fabs(-1.0000) = 1.0000
+fabs(-1.1200) = 1.1200
+fabs(inf) = inf
+fabs(-inf) = inf
+fabs(nan) = nan
+ceil(0.0000) = 0.0000
+ceil(1.0000) = 1.0000
+ceil(1.1200) = 2.0000
+ceil(-1.0000) = -1.0000
+ceil(-1.1200) = -1.0000
+ceil(inf) = OverflowError
+ceil(-inf) = OverflowError
+ceil(nan) = ValueError
+floor(0.0000) = 0.0000
+floor(1.0000) = 1.0000
+floor(1.1200) = 1.0000
+floor(-1.0000) = -1.0000
+floor(-1.1200) = -2.0000
+floor(inf) = OverflowError
+floor(-inf) = OverflowError
+floor(nan) = ValueError
+trunc(0.0000) = 0.0000
+trunc(1.0000) = 1.0000
+trunc(1.1200) = 1.0000
+trunc(-1.0000) = -1.0000
+trunc(-1.1200) = -1.0000
+trunc(inf) = OverflowError
+trunc(-inf) = OverflowError
+trunc(nan) = ValueError
+sqrt(0.0000) = 0.0000
+sqrt(1.0000) = 1.0000
+sqrt(1.1200) = 1.0583
+sqrt(-1.0000) = ValueError
+sqrt(-1.1200) = ValueError
+sqrt(inf) = inf
+sqrt(-inf) = ValueError
+sqrt(nan) = nan
+exp(0.0000) = 1.0000
+exp(1.0000) = 2.7183
+exp(1.1200) = 3.0649
+exp(-1.0000) = 0.3679
+exp(-1.1200) = 0.3263
+exp(inf) = inf
+exp(-inf) = 0.0000
+exp(nan) = nan
+log(0.0000) = ValueError
+log(1.0000) = 0.0000
+log(1.1200) = 0.1133
+log(-1.0000) = ValueError
+log(-1.1200) = ValueError
+log(inf) = inf
+log(-inf) = ValueError
+log(nan) = nan
+sin(0.0000) = 0.0000
+sin(1.0000) = 0.8415
+sin(1.1200) = 0.9001
+sin(-1.0000) = -0.8415
+sin(-1.1200) = -0.9001
+sin(inf) = ValueError
+sin(-inf) = ValueError
+sin(nan) = nan
+cos(0.0000) = 1.0000
+cos(1.0000) = 0.5403
+cos(1.1200) = 0.4357
+cos(-1.0000) = 0.5403
+cos(-1.1200) = 0.4357
+cos(inf) = ValueError
+cos(-inf) = ValueError
+cos(nan) = nan
+tan(0.0000) = 0.0000
+tan(1.0000) = 1.5574
+tan(1.1200) = 2.0660
+tan(-1.0000) = -1.5574
+tan(-1.1200) = -2.0660
+tan(inf) = ValueError
+tan(-inf) = ValueError
+tan(nan) = nan
+asin(0.0000) = 0.0000
+asin(1.0000) = 1.5708
+asin(1.1200) = ValueError
+asin(-1.0000) = -1.5708
+asin(-1.1200) = ValueError
+asin(inf) = ValueError
+asin(-inf) = ValueError
+asin(nan) = nan
+acos(0.0000) = 1.5708
+acos(1.0000) = 0.0000
+acos(1.1200) = ValueError
+acos(-1.0000) = 3.1416
+acos(-1.1200) = ValueError
+acos(inf) = ValueError
+acos(-inf) = ValueError
+acos(nan) = nan
+atan(0.0000) = 0.0000
+atan(1.0000) = 0.7854
+atan(1.1200) = 0.8419
+atan(-1.0000) = -0.7854
+atan(-1.1200) = -0.8419
+atan(inf) = 1.5708
+atan(-inf) = -1.5708
+atan(nan) = nan
+ldexp(0.0000) = 0.0000
+ldexp(1.0000) = 1.0000
+ldexp(1.1200) = 1.1200
+ldexp(-1.0000) = -1.0000
+ldexp(-1.1200) = -1.1200
+ldexp(inf) = inf
+ldexp(-inf) = -inf
+ldexp(nan) = nan
+radians(0.0000) = 0.0000
+radians(1.0000) = 0.0175
+radians(1.1200) = 0.0195
+radians(-1.0000) = -0.0175
+radians(-1.1200) = -0.0195
+radians(inf) = inf
+radians(-inf) = -inf
+radians(nan) = nan
+degrees(0.0000) = 0.0000
+degrees(1.0000) = 57.2958
+degrees(1.1200) = 64.1713
+degrees(-1.0000) = -57.2958
+degrees(-1.1200) = -64.1713
+degrees(inf) = inf
+degrees(-inf) = -inf
+degrees(nan) = nan
+pow(0.0000, 0.0000) = 1.0000
+pow(0.0000, 2.0000) = 0.0000
+pow(0.0000, -1.0000) = ValueError
+pow(1.0000, 0.0000) = 1.0000
+pow(1.2000, 0.0000) = 1.0000
+pow(-1.0000, 0.0000) = 1.0000
+pow(-1.0000, 2.0000) = 1.0000
+pow(-1.0000, 2.3000) = ValueError
+pow(0.0000, inf) = 0.0000
+pow(0.5000, inf) = 0.0000
+pow(0.5000, -inf) = inf
+pow(0.9000, inf) = 0.0000
+pow(0.9000, -inf) = inf
+pow(1.2000, inf) = inf
+pow(1.2000, -inf) = 0.0000
+pow(-0.5000, inf) = 0.0000
+pow(-0.5000, -inf) = inf
+pow(-0.9000, inf) = 0.0000
+pow(-0.9000, -inf) = inf
+pow(-1.2000, inf) = inf
+pow(-1.2000, -inf) = 0.0000
+pow(inf, 0.0000) = 1.0000
+pow(inf, 1.2000) = inf
+pow(inf, -1.2000) = 0.0000
+pow(inf, inf) = inf
+pow(inf, -inf) = 0.0000
+pow(-inf, inf) = inf
+pow(-inf, -inf) = 0.0000
+pow(0.0000, nan) = nan
+pow(nan, 0.0000) = 1.0000
+pow(1.0000, nan) = 1.0000
+pow(nan, 1.0000) = nan
+pow(inf, nan) = nan
+pow(nan, inf) = nan
+pow(nan, nan) = nan
+log(0.0000, 0.0000) = ValueError
+log(0.0000, 2.0000) = ValueError
+log(0.0000, -1.0000) = ValueError
+log(1.0000, 0.0000) = ValueError
+log(1.2000, 0.0000) = ValueError
+log(-1.0000, 0.0000) = ValueError
+log(-1.0000, 2.0000) = ValueError
+log(-1.0000, 2.3000) = ValueError
+log(0.0000, inf) = ValueError
+log(0.5000, inf) = -0.0000
+log(0.5000, -inf) = ValueError
+log(0.9000, inf) = -0.0000
+log(0.9000, -inf) = ValueError
+log(1.2000, inf) = 0.0000
+log(1.2000, -inf) = ValueError
+log(-0.5000, inf) = ValueError
+log(-0.5000, -inf) = ValueError
+log(-0.9000, inf) = ValueError
+log(-0.9000, -inf) = ValueError
+log(-1.2000, inf) = ValueError
+log(-1.2000, -inf) = ValueError
+log(inf, 0.0000) = ValueError
+log(inf, 1.2000) = inf
+log(inf, -1.2000) = ValueError
+log(inf, inf) = nan
+log(inf, -inf) = ValueError
+log(-inf, inf) = ValueError
+log(-inf, -inf) = ValueError
+log(0.0000, nan) = ValueError
+log(nan, 0.0000) = ValueError
+log(1.0000, nan) = nan
+log(nan, 1.0000) = ZeroDivisionError
+log(inf, nan) = nan
+log(nan, inf) = nan
+log(nan, nan) = nan
+fmod(0.0000, 0.0000) = ValueError
+fmod(0.0000, 2.0000) = 0.0000
+fmod(0.0000, -1.0000) = 0.0000
+fmod(1.0000, 0.0000) = ValueError
+fmod(1.2000, 0.0000) = ValueError
+fmod(-1.0000, 0.0000) = ValueError
+fmod(-1.0000, 2.0000) = -1.0000
+fmod(-1.0000, 2.3000) = -1.0000
+fmod(0.0000, inf) = 0.0000
+fmod(0.5000, inf) = 0.5000
+fmod(0.5000, -inf) = 0.5000
+fmod(0.9000, inf) = 0.9000
+fmod(0.9000, -inf) = 0.9000
+fmod(1.2000, inf) = 1.2000
+fmod(1.2000, -inf) = 1.2000
+fmod(-0.5000, inf) = -0.5000
+fmod(-0.5000, -inf) = -0.5000
+fmod(-0.9000, inf) = -0.9000
+fmod(-0.9000, -inf) = -0.9000
+fmod(-1.2000, inf) = -1.2000
+fmod(-1.2000, -inf) = -1.2000
+fmod(inf, 0.0000) = ValueError
+fmod(inf, 1.2000) = ValueError
+fmod(inf, -1.2000) = ValueError
+fmod(inf, inf) = ValueError
+fmod(inf, -inf) = ValueError
+fmod(-inf, inf) = ValueError
+fmod(-inf, -inf) = ValueError
+fmod(0.0000, nan) = nan
+fmod(nan, 0.0000) = nan
+fmod(1.0000, nan) = nan
+fmod(nan, 1.0000) = nan
+fmod(inf, nan) = nan
+fmod(nan, inf) = nan
+fmod(nan, nan) = nan
+atan2(0.0000, 0.0000) = 0.0000
+atan2(0.0000, 2.0000) = 0.0000
+atan2(0.0000, -1.0000) = 3.1416
+atan2(1.0000, 0.0000) = 1.5708
+atan2(1.2000, 0.0000) = 1.5708
+atan2(-1.0000, 0.0000) = -1.5708
+atan2(-1.0000, 2.0000) = -0.4636
+atan2(-1.0000, 2.3000) = -0.4101
+atan2(0.0000, inf) = 0.0000
+atan2(0.5000, inf) = 0.0000
+atan2(0.5000, -inf) = 3.1416
+atan2(0.9000, inf) = 0.0000
+atan2(0.9000, -inf) = 3.1416
+atan2(1.2000, inf) = 0.0000
+atan2(1.2000, -inf) = 3.1416
+atan2(-0.5000, inf) = -0.0000
+atan2(-0.5000, -inf) = -3.1416
+atan2(-0.9000, inf) = -0.0000
+atan2(-0.9000, -inf) = -3.1416
+atan2(-1.2000, inf) = -0.0000
+atan2(-1.2000, -inf) = -3.1416
+atan2(inf, 0.0000) = 1.5708
+atan2(inf, 1.2000) = 1.5708
+atan2(inf, -1.2000) = 1.5708
+atan2(inf, inf) = 0.7854
+atan2(inf, -inf) = 2.3562
+atan2(-inf, inf) = -0.7854
+atan2(-inf, -inf) = -2.3562
+atan2(0.0000, nan) = nan
+atan2(nan, 0.0000) = nan
+atan2(1.0000, nan) = nan
+atan2(nan, 1.0000) = nan
+atan2(inf, nan) = nan
+atan2(nan, inf) = nan
+atan2(nan, nan) = nan
+copysign(0.0000, 0.0000) = 0.0000
+copysign(0.0000, 2.0000) = 0.0000
+copysign(0.0000, -1.0000) = -0.0000
+copysign(1.0000, 0.0000) = 1.0000
+copysign(1.2000, 0.0000) = 1.2000
+copysign(-1.0000, 0.0000) = 1.0000
+copysign(-1.0000, 2.0000) = 1.0000
+copysign(-1.0000, 2.3000) = 1.0000
+copysign(0.0000, inf) = 0.0000
+copysign(0.5000, inf) = 0.5000
+copysign(0.5000, -inf) = -0.5000
+copysign(0.9000, inf) = 0.9000
+copysign(0.9000, -inf) = -0.9000
+copysign(1.2000, inf) = 1.2000
+copysign(1.2000, -inf) = -1.2000
+copysign(-0.5000, inf) = 0.5000
+copysign(-0.5000, -inf) = -0.5000
+copysign(-0.9000, inf) = 0.9000
+copysign(-0.9000, -inf) = -0.9000
+copysign(-1.2000, inf) = 1.2000
+copysign(-1.2000, -inf) = -1.2000
+copysign(inf, 0.0000) = inf
+copysign(inf, 1.2000) = inf
+copysign(inf, -1.2000) = -inf
+copysign(inf, inf) = inf
+copysign(inf, -inf) = -inf
+copysign(-inf, inf) = inf
+copysign(-inf, -inf) = -inf
+copysign(0.0000, nan) = 0.0000
+copysign(nan, 0.0000) = nan
+copysign(1.0000, nan) = 1.0000
+copysign(nan, 1.0000) = nan
+copysign(inf, nan) = inf
+copysign(nan, inf) = nan
+copysign(nan, nan) = nan

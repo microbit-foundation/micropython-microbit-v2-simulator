@@ -136,6 +136,10 @@ mergeInto(LibraryManager.library, {
     return Module.board.pins[pin].isTouched();
   },
 
+  mp_js_hal_pin_get_touches: function (/** @type {number} */ pin) {
+    return Module.board.pins[pin].getAndClearTouches();
+  },
+
   mp_js_hal_pin_get_analog_period_us: function (/** @type {number} */ pin) {
     return Module.board.pins[pin].getAnalogPeriodUs();
   },
@@ -162,12 +166,12 @@ mergeInto(LibraryManager.library, {
     Module.board.display.setPixel(x, y, value);
   },
 
-  mp_js_hal_display_clear: function () {
-    Module.board.display.clear();
-  },
-
   mp_js_hal_display_read_light_level: function () {
     return Module.board.display.lightLevel.value;
+  },
+
+  mp_js_hal_display_rotate: function (/** @type {number} */ rotation) {
+    Module.board.display.rotate(rotation);
   },
 
   mp_js_hal_accelerometer_get_x: function () {
@@ -290,6 +294,10 @@ mergeInto(LibraryManager.library, {
 
   mp_js_hal_microphone_get_level: function () {
     return Module.board.microphone.soundLevel.value;
+  },
+
+  mp_js_hal_microphone_get_level_db: function () {
+    return Module.board.microphone.getSoundLevelDb();
   },
 
   mp_js_hal_audio_play_expression: function (/** @type {any} */ expr) {
